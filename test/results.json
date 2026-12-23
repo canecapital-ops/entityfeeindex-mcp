@@ -1,0 +1,1584 @@
+{
+  "plugin": "entityfeeindex",
+  "timestamp": "2026-12-23T02:10:45.836Z",
+  "passed": 315,
+  "failed": 0,
+  "total": 315,
+  "checks": [
+    {
+      "name": "health status 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "health auth none",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "health dataset sha256",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "5 tools registered",
+      "pass": true,
+      "detail": "got 5"
+    },
+    {
+      "name": "tool readOnlyHint: list_coverage",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: lookup_state_llc_fees",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: calculate_llc_total_cost",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: compare_states",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "tool readOnlyHint: get_calculator_url",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "list_coverage: 18 states",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup AZ: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup AZ: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup AZ: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup AZ: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup AZ: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup AZ: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup AZ: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup AZ: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom AZ: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom AZ: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom AZ: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom AZ: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom AZ: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom AZ: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom AZ: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CA: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CA: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CA: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CO: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CO: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CO: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CO: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CO: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CO: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CO: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup CO: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CO: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CO: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CO: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CO: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CO: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CO: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom CO: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup DE: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup DE: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup DE: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup DE: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup DE: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup DE: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup DE: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup DE: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom DE: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom DE: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom DE: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom DE: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom DE: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom DE: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom DE: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup FL: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup FL: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup FL: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup FL: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup FL: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup FL: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup FL: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup FL: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom FL: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom FL: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom FL: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom FL: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom FL: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom FL: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom FL: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup GA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup GA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup GA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup GA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup GA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup GA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup GA: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup GA: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom GA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom GA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom GA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom GA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom GA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom GA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom GA: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup IL: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup IL: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup IL: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup IL: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup IL: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup IL: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup IL: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup IL: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom IL: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom IL: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom IL: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom IL: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom IL: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom IL: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom IL: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup MI: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup MI: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup MI: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup MI: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup MI: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup MI: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup MI: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup MI: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom MI: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom MI: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom MI: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom MI: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom MI: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom MI: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom MI: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NV: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NV: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NV: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NV: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NV: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NV: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NV: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NV: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NV: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NV: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NV: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NV: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NV: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NV: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NV: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NJ: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NJ: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NJ: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NJ: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NJ: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NJ: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NJ: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NJ: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NJ: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NJ: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NJ: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NJ: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NJ: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NJ: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NJ: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NY: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NY: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NY: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NY: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NY: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NY: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NY: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NY: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NY: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NY: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NY: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NY: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NY: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NY: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NY: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NC: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NC: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NC: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NC: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NC: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NC: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NC: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup NC: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NC: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NC: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NC: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NC: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NC: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NC: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom NC: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup OH: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup OH: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup OH: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup OH: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup OH: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup OH: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup OH: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup OH: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom OH: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom OH: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom OH: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom OH: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom OH: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom OH: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom OH: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup PA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup PA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup PA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup PA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup PA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup PA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup PA: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup PA: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom PA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom PA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom PA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom PA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom PA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom PA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom PA: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup TX: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup TX: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup TX: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup TX: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup TX: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup TX: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup TX: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup TX: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom TX: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom TX: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom TX: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom TX: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom TX: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom TX: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom TX: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup VA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup VA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup VA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup VA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup VA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup VA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup VA: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup VA: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom VA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom VA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom VA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom VA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom VA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom VA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom VA: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WA: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WA: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WA: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WY: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WY: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WY: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WY: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WY: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WY: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WY: domestic fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "lookup WY: foreign fee matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WY: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WY: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WY: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WY: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WY: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WY: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc5 dom WY: statutoryTotal matches",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc foreign CA + RA: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc foreign CA + RA: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc foreign CA + RA: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc foreign CA + RA: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc foreign CA + RA: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc foreign CA + RA: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc foreign CA + RA: raTotal = 250",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "calc foreign CA + RA: labels illustrative",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_states: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_states: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_states: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_states: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_states: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_states: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "compare_states: 4 rows sorted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url DE: not error",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url DE: has disclaimer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url DE: has verification date",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url DE: has sources",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url DE: has UTM calculator link",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url DE: labels figure type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "get_calculator_url DE path",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "uncovered state returns isError",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "live URL 200: https://entityfeeindex.com/data/llc-fee-dataset.json",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://entityfeeindex.com/california-llc-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://entityfeeindex.com/delaware-llc-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://entityfeeindex.com/foreign-llc-qualification-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://entityfeeindex.com/llc-vs-s-corp-cost-calculator/",
+      "pass": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "live URL 200: https://entityfeeindex.com/icons/icon-512.png",
+      "pass": true,
+      "detail": "status 200"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "entityfeeindex",
+  "version": "0.1.0",
+  "description": "Look up statutory US LLC formation fees, foreign qualification fees, periodic report fees, and 1-to-10-year total costs across 18 US states from EntityFeeIndex.",
+  "author": {
+    "name": "Cane Capital LLC",
+    "url": "https://entityfeeindex.com/"
+  },
+  "homepage": "https://entityfeeindex.com/",
+  "license": "Dataset: free to cite with attribution to EntityFeeIndex and a link to https://entityfeeindex.com/data/",
+  "keywords": [
+    "llc",
+    "llc formation",
+    "foreign qualification",
+    "franchise tax",
+    "annual report fee",
+    "secretary of state"
+  ],
+  "extensions": {
+    "com.openai": {
+      "displayName": "EntityFeeIndex",
+      "shortDescription": "Statutory US LLC formation, foreign qualification & 5-year fee calculator for 18 states.",
+      "category": "Business",
+      "privacyPolicyUrl": "https://entityfeeindex.com/privacy/",
+      "termsOfServiceUrl": "https://entityfeeindex.com/terms/",
+      "logoPath": "assets/logo.png"
+    }
+  }
+}
